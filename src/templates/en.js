@@ -1,0 +1,123 @@
+// English templates for ReplyRent local reply engine.
+const en = {
+  friendly: {
+    greeting: [
+      "Hello, thank you for sharing your feedback.",
+      "Hi there, thanks for taking the time to review us.",
+      "Hello and thank you for your review.",
+      "Hi, we appreciate you sharing your experience.",
+      "Hello, many thanks for your kind review.",
+      "Hi there, thank you for choosing us and for your feedback.",
+    ],
+    thanks: [
+      "We are delighted you enjoyed your rental experience.",
+      "It is wonderful to hear you had a smooth trip with us.",
+      "We are so glad our team could help make your journey pleasant.",
+      "Thank you for your kind words about our service.",
+      "We are happy to hear everything went well with your booking.",
+      "Your positive feedback means a lot to our small team.",
+    ],
+    apology: [
+      "We are sorry your experience did not meet expectations.",
+      "We are sorry to hear about the difficulties you described.",
+      "We regret that your rental did not go as smoothly as hoped.",
+      "We are sorry for the inconvenience you experienced.",
+      "Thank you for letting us know, and we are sorry for the trouble.",
+      "We are sorry to hear things did not go well on this occasion.",
+    ],
+    topicGeneric: [
+      "Thank you for highlighting this aspect of your rental.",
+      "We have noted your comments about this part of the service.",
+      "We appreciate you bringing this matter to our attention.",
+      "Your remarks on this point are important to us.",
+      "We take your comments on this topic seriously.",
+      "Thank you for describing this part of your experience.",
+    ],
+    invitation: [
+      "We would be glad to welcome you again in the future.",
+      "We hope to have the chance to welcome you back soon.",
+      "It would be a pleasure to assist you again on your next visit.",
+      "We look forward to the opportunity to serve you again.",
+      "We would love to see you again whenever you travel here.",
+      "You are always welcome back with us.",
+    ],
+    contact: [
+      "Please feel free to contact us directly so we can look into this further.",
+      "You are welcome to reach out to our team directly for further assistance.",
+      "Do not hesitate to get in touch with us directly if we can help.",
+      "Our team remains at your disposal for anything you may need.",
+      "Please reach out to us directly and we will be glad to help.",
+      "Feel free to message or call us directly at your convenience.",
+    ],
+    signoff: [
+      "Kind regards",
+      "Warm regards",
+      "Best regards",
+      "With kind regards",
+      "Thank you again",
+      "Sincerely",
+    ],
+  },
+  formal: {
+    greeting: [
+      "Dear Guest, thank you for sharing your feedback.",
+      "Dear Customer, we thank you for your review.",
+      "Dear Sir or Madam, thank you for taking the time to write to us.",
+      "Dear Guest, we appreciate your detailed feedback.",
+      "Dear Customer, thank you for choosing our services.",
+      "Dear Guest, thank you for informing us of your experience.",
+    ],
+    thanks: [
+      "We are pleased to learn that your rental experience was satisfactory.",
+      "It is gratifying to hear that our service met your expectations.",
+      "We appreciate your positive remarks regarding our service.",
+      "We are honoured by your kind evaluation of our team.",
+      "Your satisfaction with the booking process is greatly appreciated.",
+      "We value your acknowledgement of our efforts.",
+    ],
+    apology: [
+      "We regret that your experience did not meet expectations.",
+      "Please accept our apologies for the inconvenience described.",
+      "We are sorry to learn of the issues encountered during your rental.",
+      "We sincerely regret the difficulties outlined in your review.",
+      "Please accept our sincere apologies for the trouble experienced.",
+      "We regret any inconvenience caused during your rental.",
+    ],
+    topicGeneric: [
+      "We have duly noted your remarks concerning this matter.",
+      "Your observations on this subject have been recorded.",
+      "We attach importance to the points you have raised.",
+      "The matter you describe will be reviewed with care.",
+      "We acknowledge your comments with regard to this topic.",
+      "Your feedback on this matter is taken into careful consideration.",
+    ],
+    invitation: [
+      "We would be pleased to welcome you again in the future.",
+      "We remain at your service should you travel here again.",
+      "We hope to have the honour of serving you again.",
+      "It would be our pleasure to assist you on a future occasion.",
+      "We trust we may welcome you again at a later date.",
+      "We would appreciate the opportunity to serve you again.",
+    ],
+    contact: [
+      "Please do not hesitate to contact us directly for further assistance.",
+      "Our team remains available should you wish to discuss this further.",
+      "Kindly contact our office directly at your convenience.",
+      "We invite you to communicate with us directly regarding this matter.",
+      "Please feel welcome to address our team directly for any clarification.",
+      "Our office is available for any further information you may require.",
+    ],
+    signoff: [
+      "Yours faithfully",
+      "Kind regards",
+      "With best regards",
+      "Respectfully",
+      "Yours sincerely",
+      "Best regards",
+    ],
+  },
+};
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = en;
+}
