@@ -4,7 +4,7 @@ const config = {
   APP_NAME: "ReplyRent",
   PLANS: [
     { id: "TRIAL", name: "Trial", priceEUR: 0, repliesPerMonth: 10 },
-    { id: "STARTER", name: "Starter", priceEUR: 19, repliesPerMonth: 150 },
+    { id: "STARTER", name: "Starter", priceEUR: 0, repliesPerMonth: 150 },
   ],
   TRIAL_LIFETIME_REPLIES: 10,
   FREE_REGENERATIONS_PER_REVIEW: 3,
